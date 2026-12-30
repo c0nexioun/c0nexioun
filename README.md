@@ -18,7 +18,7 @@
 
 </div>
  <div align="center">
-heㅤ/ㅤthey  
+heㅤ/ㅤhim  
  </p>
 </p>
 <div align="center">
